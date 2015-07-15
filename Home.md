@@ -1,2 +1,2 @@
-### Welcome to the TaleCraft Wiki!
-You can find the TaleCraft Wiki [here](http://talecraft.wikia.com/wiki/Talecraft_Wiki).
+## Welcome to the TaleCraft Wiki
+The TaleCraft Wiki is located [here](http://talecraft.wikia.com/wiki/Talecraft_Wiki).
